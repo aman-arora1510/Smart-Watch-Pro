@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Showcase</title>
+    <p>This is Working </p>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #1565c0;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: white;
+        }
+
+        .hero-text {
+            max-width: 400px;
+            margin: 20px;
+        }
+
+        .hero-text h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            margin-bottom: 20px;
+        }
+
+        .hero-text button {
+            padding: 12px 20px;
+            background: #1e88e5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .hero-text button:hover {
+            background: #0d47a1;
+        }
+
+        .hero img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .pricing {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .price-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .price-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .price-card button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #1e88e5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 600px) {
+            .hero {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SmartWatch Pro</h1>
+    <p>The Future on Your Wrist</p>
+    <p>Abcd</p>
+</header>
+
+<nav class="navbar">
+    <div class="logo">SmartWatch Pro</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        
+    </div>
+</nav>
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>SmartWatch Pro</h2>
+        <p>Track fitness, monitor health, and stay connected anytime.</p>
+        <button onclick="buyNow()">Buy Now</button>
+    </div>
+    <img src="./Images/SmartWatch.jpg" alt="SmartWatch">
+</div>
+
+<section id="features">
+    <h2 style="text-align:center; margin-bottom:20px;">Key Features</h2>
+    <div class="features">
+        <div class="feature-card">⌚ Sleek Design</div>
+        <div class="feature-card">❤️ Heart Rate Monitor</div>
+        <div class="feature-card">📱 Phone Notifications</div>
+        <div class="feature-card">🔋 Long Battery Life</div>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2 style="text-align:center; margin-bottom:20px;">Pricing</h2>
+    <div class="pricing">
+        <div class="price-card">
+            <h3>Basic</h3>
+            <p>₹1499</p>
+            <p>Fitness Tracking</p>
+            <button>Buy</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Standard</h3>
+            <p>₹2499</p>
+            <p>Fitness + Notifications</p>
+            <button>Buy</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium</h3>
+            <p>₹3499</p>
+            <p>All Features + Warranty</p>
+            <button>Buy</button>
+        </div>
+    </div>
+</section>
+
+
+<section id="reviews">
+    <h2 style="text-align:center; margin-bottom:20px;">Customer Reviews</h2>
+    <div class="testimonials">
+        <div class="testimonial">
+            ⭐⭐⭐⭐⭐ <br>
+            Amazing quality and battery life!
+        </div>
+        <div class="testimonial">
+            ⭐⭐⭐⭐ <br>
+            Very useful for fitness tracking.
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 SmartWatch Pro | All Rights Reserved
+</footer>
+
+<script>
+    function buyNow() {
+        alert("Thank you for choosing SmartWatch Pro!");
+    }
+</script>
+
+</body>
+</html>
